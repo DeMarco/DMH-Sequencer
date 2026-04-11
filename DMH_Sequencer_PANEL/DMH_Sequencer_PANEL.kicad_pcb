@@ -319,7 +319,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "2ae88b31-0433-4b68-ac21-4cf40c696772")
+			(uuid "3035329e-2497-40a3-9d12-c68467355739")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/Eledis 1A11-NF1STSE SPDT Toggle Switch.stp"
@@ -594,7 +594,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "682fc440-e621-467d-84c5-50688da25543")
+			(uuid "ed91fee4-e393-4616-a19d-a730d42f73b5")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -606,7 +606,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "682fc440-e621-467d-84c5-50688da25543")
+			(uuid "24796248-6c65-4c4c-ba90-18e2dd4efdb3")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -618,7 +618,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "682fc440-e621-467d-84c5-50688da25543")
+			(uuid "e52c5bd9-9e73-4700-9632-2937df5ed638")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -628,7 +628,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "682fc440-e621-467d-84c5-50688da25543")
+			(uuid "cd87420a-6492-41d9-8c4c-33cc9be49fda")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -638,7 +638,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "682fc440-e621-467d-84c5-50688da25543")
+			(uuid "ce230633-5722-44be-9e71-aed20de14275")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -650,7 +650,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "682fc440-e621-467d-84c5-50688da25543")
+			(uuid "60de4f23-2677-43f5-871f-927b2f749dca")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -662,7 +662,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "682fc440-e621-467d-84c5-50688da25543")
+			(uuid "7797d3e6-a289-4c4e-88aa-b920786bc93d")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -674,7 +674,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "682fc440-e621-467d-84c5-50688da25543")
+			(uuid "3f77cce5-24e6-4e3d-b84e-d6e14113a6c3")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -686,7 +686,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "682fc440-e621-467d-84c5-50688da25543")
+			(uuid "cd4d7583-c730-45c0-abc9-9faa4eaf0741")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -1019,7 +1019,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "b2558811-bbca-41a2-b599-abd09a581144")
+			(uuid "717ed2d9-7eff-4e07-943b-5dcd70c5d711")
 		)
 		(pad "1" thru_hole oval
 			(at 0 6)
@@ -1031,7 +1031,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "b2558811-bbca-41a2-b599-abd09a581144")
+			(uuid "4646108c-2c6b-4f88-8a51-9a1a59c9ec2e")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-2-a-3d.stp"
@@ -1490,7 +1490,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "f96cdea0-5c71-4dfe-8785-eca65b80c0b8")
+			(uuid "b0010021-d51d-4c86-a249-7dc1c6701bc7")
 		)
 		(pad "1" thru_hole oval
 			(at 0 6)
@@ -1502,7 +1502,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "f96cdea0-5c71-4dfe-8785-eca65b80c0b8")
+			(uuid "a75c645b-362a-4b6d-be50-2ed51e63b9d7")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-2-a-3d.stp"
@@ -1719,7 +1719,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "a0cf55e9-fa4c-4ac7-b535-4dc2933ee0aa")
+			(uuid "c985e125-7b48-4a8a-a4ba-9ae6210486e8")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/Eledis 1A11-NF1STSE SPDT Toggle Switch.stp"
@@ -2117,7 +2117,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "34f0011d-5c99-47d2-b695-5d1b85dc44be")
+			(uuid "f6df8cec-41c2-46bd-a830-b45b67d9fc33")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-0-a-3d.stp"
@@ -2386,7 +2386,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "f80f6155-1e9b-42df-8646-329ef674c5c4")
+			(uuid "3457dc7e-4b65-4c08-9f04-6c0607c4bf35")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -2398,7 +2398,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "f80f6155-1e9b-42df-8646-329ef674c5c4")
+			(uuid "04acb7fd-77b4-4fb6-a71f-3f382ef267e9")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -2410,7 +2410,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "f80f6155-1e9b-42df-8646-329ef674c5c4")
+			(uuid "b56c2efc-6801-4e4b-be55-318d81f9ba1b")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -2420,7 +2420,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "f80f6155-1e9b-42df-8646-329ef674c5c4")
+			(uuid "81ceeec8-ef0b-45fe-8d80-b3b0bf51c0e6")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -2430,7 +2430,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "f80f6155-1e9b-42df-8646-329ef674c5c4")
+			(uuid "bfd1cd4e-451d-4e88-98e4-d27cbed1e2c3")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -2442,7 +2442,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "f80f6155-1e9b-42df-8646-329ef674c5c4")
+			(uuid "97a88c82-d0dc-437f-8dba-8124c92e749d")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -2454,7 +2454,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "f80f6155-1e9b-42df-8646-329ef674c5c4")
+			(uuid "d58b6364-12de-4767-9ced-1a2115121591")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -2466,7 +2466,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "f80f6155-1e9b-42df-8646-329ef674c5c4")
+			(uuid "8d2885f0-c2ac-4102-89ff-28ecd289a5ed")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -2478,7 +2478,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "f80f6155-1e9b-42df-8646-329ef674c5c4")
+			(uuid "be543854-ebe5-4324-a811-af16374dcc6e")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -2919,7 +2919,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "a66409b2-9307-4bc6-8581-39ee74ab7139")
+			(uuid "0653f3f8-7a7c-4fc2-bd1c-d97d1feddcbf")
 		)
 		(pad "1" thru_hole oval
 			(at 0 6)
@@ -2931,7 +2931,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "a66409b2-9307-4bc6-8581-39ee74ab7139")
+			(uuid "9547fb4f-7aad-42cf-ac10-33541a90894a")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-2-a-3d.stp"
@@ -3212,7 +3212,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "a20caaf3-615d-4f70-b977-e9bb2a908ecc")
+			(uuid "8cfa5be7-dc3b-43af-9eab-61cecaa9146a")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/Eledis 1A11-NF1STSE SPDT Toggle Switch.stp"
@@ -3638,7 +3638,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "43e06398-5168-41e8-93c9-0c27c4b7e51a")
+			(uuid "3947d2f5-e687-4764-a549-213fd2035365")
 		)
 		(pad "1" thru_hole oval
 			(at 0 6)
@@ -3650,7 +3650,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "43e06398-5168-41e8-93c9-0c27c4b7e51a")
+			(uuid "b7287135-d123-4725-95ed-62e043c9efee")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-2-a-3d.stp"
@@ -3879,7 +3879,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3dc9c2ed-d959-49e7-a3c3-14f961a795c8")
+			(uuid "9d1c0218-d866-437f-97eb-ec7d3254e5c6")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/Eledis 1A11-NF1STSE SPDT Toggle Switch.stp"
@@ -4160,7 +4160,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3462f84e-a416-469a-91f8-27414fae8eda")
+			(uuid "1a2251b5-1f0f-4d1d-ba4d-5927bdb1a9c6")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -4172,7 +4172,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3462f84e-a416-469a-91f8-27414fae8eda")
+			(uuid "5ebe8082-c454-4500-83ed-9a0ba17dcdcb")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -4184,7 +4184,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3462f84e-a416-469a-91f8-27414fae8eda")
+			(uuid "51479730-b5bf-425f-9f2d-f314757a589f")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -4194,7 +4194,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3462f84e-a416-469a-91f8-27414fae8eda")
+			(uuid "f50a1295-2e3a-4763-a244-bb6e8dbd7dd2")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -4204,7 +4204,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3462f84e-a416-469a-91f8-27414fae8eda")
+			(uuid "fe1ac464-6e52-4987-8bde-5dda1912ba1d")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -4216,7 +4216,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3462f84e-a416-469a-91f8-27414fae8eda")
+			(uuid "c5f30ed3-5fc7-4b7d-85fe-391bab5506d7")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -4228,7 +4228,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3462f84e-a416-469a-91f8-27414fae8eda")
+			(uuid "44805881-9fdd-48e6-81d0-89e3c19cd05d")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -4240,7 +4240,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3462f84e-a416-469a-91f8-27414fae8eda")
+			(uuid "88e726dd-fd50-4732-a8e5-8d262fb75328")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -4252,7 +4252,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3462f84e-a416-469a-91f8-27414fae8eda")
+			(uuid "556ec6b0-9456-4682-b153-8bf854475dd1")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -4810,7 +4810,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c9eb4260-e5ac-45b9-a2e0-1e0080dfe182")
+			(uuid "5d38056d-fd9e-451c-ae77-eac125fe573b")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -4822,7 +4822,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c9eb4260-e5ac-45b9-a2e0-1e0080dfe182")
+			(uuid "b7a65430-5b98-41a3-902a-b949962820d7")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -4834,7 +4834,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c9eb4260-e5ac-45b9-a2e0-1e0080dfe182")
+			(uuid "e63747c4-8a3b-430f-bf9e-de4bed4c2c76")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -4844,7 +4844,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c9eb4260-e5ac-45b9-a2e0-1e0080dfe182")
+			(uuid "743d4a11-ec25-4c7b-ac37-78961e5ca9f9")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -4854,7 +4854,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c9eb4260-e5ac-45b9-a2e0-1e0080dfe182")
+			(uuid "9ea964ff-d050-4b9b-be35-515b6a5fa84b")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -4866,7 +4866,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c9eb4260-e5ac-45b9-a2e0-1e0080dfe182")
+			(uuid "578df467-8b9f-4443-a9b9-b75d4403d4a7")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -4878,7 +4878,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c9eb4260-e5ac-45b9-a2e0-1e0080dfe182")
+			(uuid "671f8f8e-1bc9-4203-af2d-eae4cf71afc8")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -4890,7 +4890,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c9eb4260-e5ac-45b9-a2e0-1e0080dfe182")
+			(uuid "b4607fb0-fba0-4bde-8c6b-ca1c29c8e463")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -4902,7 +4902,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c9eb4260-e5ac-45b9-a2e0-1e0080dfe182")
+			(uuid "ae5d40fb-309e-4997-a7e1-cffcdf375f0e")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -5509,7 +5509,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "2e579c9f-e24c-4f4a-9990-0a01ebdde0f1")
+			(uuid "01573777-daae-431a-89eb-92d8d7411ec0")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -5521,7 +5521,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "2e579c9f-e24c-4f4a-9990-0a01ebdde0f1")
+			(uuid "05d51a4f-9dbf-42df-8419-8a785746db10")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -5533,7 +5533,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "2e579c9f-e24c-4f4a-9990-0a01ebdde0f1")
+			(uuid "5a44d172-92ae-4eb0-9a3e-33dbdb8bfa09")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -5543,7 +5543,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "2e579c9f-e24c-4f4a-9990-0a01ebdde0f1")
+			(uuid "4565fc70-25db-4eed-b0bd-3bb9d7eccaae")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -5553,7 +5553,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "2e579c9f-e24c-4f4a-9990-0a01ebdde0f1")
+			(uuid "5762da87-40be-4678-bc61-e2f2711f08c9")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -5565,7 +5565,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "2e579c9f-e24c-4f4a-9990-0a01ebdde0f1")
+			(uuid "8e43f79e-0536-496f-a8f3-48fc20fda3db")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -5577,7 +5577,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "2e579c9f-e24c-4f4a-9990-0a01ebdde0f1")
+			(uuid "8596c182-644f-4955-a012-178f2eb37b0c")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -5589,7 +5589,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "2e579c9f-e24c-4f4a-9990-0a01ebdde0f1")
+			(uuid "4f4b2817-38a3-4d30-9ae7-6d88d32fffb9")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -5601,7 +5601,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "2e579c9f-e24c-4f4a-9990-0a01ebdde0f1")
+			(uuid "29694251-dd63-489b-bdd8-7421d0a2b44a")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -5858,7 +5858,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "190172a0-3ba9-44be-b5af-071933543689")
+			(uuid "8455a8a2-5b4a-4aaa-adb5-d6bbb512f469")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -5870,7 +5870,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "190172a0-3ba9-44be-b5af-071933543689")
+			(uuid "21b30e3c-4ab9-4c39-ae5c-0f4b354f121a")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -5882,7 +5882,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "190172a0-3ba9-44be-b5af-071933543689")
+			(uuid "0bd33e87-29b8-4b43-a921-6bd1c861b585")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -5892,7 +5892,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "190172a0-3ba9-44be-b5af-071933543689")
+			(uuid "6ae7001c-db84-4e27-9f0f-9adc19cca161")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -5902,7 +5902,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "190172a0-3ba9-44be-b5af-071933543689")
+			(uuid "43ff2371-6721-4779-9239-2a655b28a571")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -5914,7 +5914,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "190172a0-3ba9-44be-b5af-071933543689")
+			(uuid "0f7925fe-fcd3-4d14-966b-797ff8a4a7ca")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -5926,7 +5926,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "190172a0-3ba9-44be-b5af-071933543689")
+			(uuid "5e8d368c-03a5-48c0-800b-7500a91aae7c")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -5938,7 +5938,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "190172a0-3ba9-44be-b5af-071933543689")
+			(uuid "df48760c-05f5-4712-b403-735f6c199ff5")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -5950,7 +5950,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "190172a0-3ba9-44be-b5af-071933543689")
+			(uuid "e3a7bdd5-dbfc-4dd1-bbc2-de82432a1302")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -6149,7 +6149,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "334decbf-93d4-4b53-bb5e-54cb451b9e8d")
+			(uuid "adab10fa-7c12-440b-9fa9-77d016b8546b")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/Eledis 1A11-NF1STSE SPDT Toggle Switch.stp"
@@ -6357,7 +6357,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "08ddc1aa-cb61-465a-84e3-668a4b2e77cf")
+			(uuid "7d5e9cbf-59c9-4b79-ad4e-ae3584c5c772")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/Eledis 1A11-NF1STSE SPDT Toggle Switch.stp"
@@ -6626,7 +6626,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "809e31cb-9452-4122-bfa8-1777c3b92b61")
+			(uuid "32ab7a49-1ca2-489a-b337-98dc0f0e3b47")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -6638,7 +6638,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "809e31cb-9452-4122-bfa8-1777c3b92b61")
+			(uuid "b52ea4c0-9114-4b22-85bd-454c2d669012")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -6650,7 +6650,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "809e31cb-9452-4122-bfa8-1777c3b92b61")
+			(uuid "8fc18959-ca8c-4cf6-89c8-43f71f9a161b")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -6660,7 +6660,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "809e31cb-9452-4122-bfa8-1777c3b92b61")
+			(uuid "d4dfb76b-8139-4292-8330-9c2bee4e29ec")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -6670,7 +6670,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "809e31cb-9452-4122-bfa8-1777c3b92b61")
+			(uuid "e4660ca1-e78b-48bd-b1bf-815e1f5e4045")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -6682,7 +6682,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "809e31cb-9452-4122-bfa8-1777c3b92b61")
+			(uuid "fcd1ab0c-f0e9-4237-b131-9029b02f5fd4")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -6694,7 +6694,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "809e31cb-9452-4122-bfa8-1777c3b92b61")
+			(uuid "bc08dd4e-5be1-42a5-8182-04b2d2879733")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -6706,7 +6706,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "809e31cb-9452-4122-bfa8-1777c3b92b61")
+			(uuid "def32196-d49c-4c68-bb4e-5592d8268f8f")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -6718,7 +6718,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "809e31cb-9452-4122-bfa8-1777c3b92b61")
+			(uuid "006ddaa0-d745-4c0c-b02f-7b86b4aee238")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -6978,7 +6978,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "fadc662b-10a6-4a77-b86f-055942addea1")
+			(uuid "06bfc3ff-225e-4a85-aba6-1db4c0dd4bdd")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -6990,7 +6990,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "fadc662b-10a6-4a77-b86f-055942addea1")
+			(uuid "68e7aa9e-e88e-480c-947f-0930247b5386")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -7002,7 +7002,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "fadc662b-10a6-4a77-b86f-055942addea1")
+			(uuid "59218f97-4f63-44fe-82e7-dd70d8fbc674")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -7012,7 +7012,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "fadc662b-10a6-4a77-b86f-055942addea1")
+			(uuid "4e0f4013-1e67-4ce3-bcab-c68245b95b52")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -7022,7 +7022,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "fadc662b-10a6-4a77-b86f-055942addea1")
+			(uuid "6c3c86d8-1fa2-4178-a331-f92b2628c9ce")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -7034,7 +7034,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "fadc662b-10a6-4a77-b86f-055942addea1")
+			(uuid "17c96bf9-20f5-4ca4-b799-7b4ff8293676")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -7046,7 +7046,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "fadc662b-10a6-4a77-b86f-055942addea1")
+			(uuid "c818d6f4-62cb-4584-ab19-e167fe3244fd")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -7058,7 +7058,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "fadc662b-10a6-4a77-b86f-055942addea1")
+			(uuid "640d1f1c-b512-4a9e-8258-13117b83ab56")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -7070,7 +7070,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "fadc662b-10a6-4a77-b86f-055942addea1")
+			(uuid "b8506fa9-3f42-4c41-ad8b-b4443da57089")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -7284,7 +7284,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "5783c81d-a6e8-426e-b941-375cf7229446")
+			(uuid "98138e65-f8c0-405f-8241-f3270a26c134")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/Eledis 1A11-NF1STSE SPDT Toggle Switch.stp"
@@ -7615,7 +7615,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "908fa228-0646-4529-8959-0e633e4619d0")
+			(uuid "2798c4de-428b-4d4e-ad59-e0ec470c6c00")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -7627,7 +7627,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "908fa228-0646-4529-8959-0e633e4619d0")
+			(uuid "3536626c-0151-4a94-9b90-c4397dbe8867")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -7639,7 +7639,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "908fa228-0646-4529-8959-0e633e4619d0")
+			(uuid "34953c29-4dfa-4daa-ba7f-bd3726e221d2")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -7649,7 +7649,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "908fa228-0646-4529-8959-0e633e4619d0")
+			(uuid "496c4b3e-c784-4908-9d98-49aa4bbb890e")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -7659,7 +7659,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "908fa228-0646-4529-8959-0e633e4619d0")
+			(uuid "2ce3bb77-0069-4139-9659-6a92cda763a6")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -7671,7 +7671,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "908fa228-0646-4529-8959-0e633e4619d0")
+			(uuid "f498abad-d24a-446a-ad4d-c85594440ef6")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -7683,7 +7683,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "908fa228-0646-4529-8959-0e633e4619d0")
+			(uuid "717bf6e4-dbc6-422a-9565-901f32e77267")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -7695,7 +7695,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "908fa228-0646-4529-8959-0e633e4619d0")
+			(uuid "19f39c41-d07c-40c2-a9a1-e8761d7046c6")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -7707,7 +7707,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "908fa228-0646-4529-8959-0e633e4619d0")
+			(uuid "c4b971fa-3d95-4636-9f30-cfe84b75db2d")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -8054,7 +8054,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c550c7f5-3790-47fd-bbce-f0a5b52e008f")
+			(uuid "4542b4af-c4ec-4f87-b01b-c85adc6f6ad1")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -8066,7 +8066,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c550c7f5-3790-47fd-bbce-f0a5b52e008f")
+			(uuid "f3883c10-bc5c-4687-8aef-2171445f1132")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -8078,7 +8078,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c550c7f5-3790-47fd-bbce-f0a5b52e008f")
+			(uuid "30dc0a71-5d54-44b8-9e68-a293017201e6")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -8088,7 +8088,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c550c7f5-3790-47fd-bbce-f0a5b52e008f")
+			(uuid "51a795f4-9d32-4c52-98df-0743dd60bcf6")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -8098,7 +8098,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c550c7f5-3790-47fd-bbce-f0a5b52e008f")
+			(uuid "003e5045-2f27-42ab-9c5f-a16491c7eef0")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -8110,7 +8110,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c550c7f5-3790-47fd-bbce-f0a5b52e008f")
+			(uuid "2dbcbf90-2acd-4fa8-a8b6-a2300a7778a9")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -8122,7 +8122,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c550c7f5-3790-47fd-bbce-f0a5b52e008f")
+			(uuid "78560fc7-a6c8-4c1a-8b4b-8917c3710da6")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -8134,7 +8134,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c550c7f5-3790-47fd-bbce-f0a5b52e008f")
+			(uuid "571aea8d-be59-4409-a588-c29d7f7d0597")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -8146,7 +8146,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c550c7f5-3790-47fd-bbce-f0a5b52e008f")
+			(uuid "de7a2ff2-9106-4e47-87c4-163ea390e14e")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -8809,7 +8809,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "4e77979e-ed94-4e1f-97e2-857540935bf1")
+			(uuid "32b67fb1-db52-42d6-847a-a8c3a0a2280c")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/ACCKPP1915NLP14.stp"
@@ -9354,7 +9354,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "d7ed7c03-3df5-4d57-aca3-abbafe0c0411")
+			(uuid "4f53d967-3623-419d-a8bb-a944e628582d")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-0-a-3d.stp"
@@ -9817,7 +9817,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "37b033b4-6672-4c07-837a-fb16a73ab691")
+			(uuid "84f7a34c-e776-4865-a883-b6b0a3585d40")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/Eledis 1A11-NF1STSE SPDT Toggle Switch.stp"
@@ -10209,7 +10209,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "dd572ce3-9bdd-497b-8b27-19bbbe7ccf9e")
+			(uuid "a6ea2ac1-b224-4941-b379-99c393a488a0")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-0-a-3d.stp"
@@ -10747,7 +10747,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "f776bb4d-33e5-4b1e-92ca-a00523ed8e2f")
+			(uuid "eacd7613-6615-4ffd-ac41-434883be7381")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-0-a-3d.stp"
@@ -10964,7 +10964,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "402f5366-0419-402e-82b4-c29a4fd07651")
+			(uuid "ea784eb2-c582-4026-a67b-0a684abba382")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/Eledis 1A11-NF1STSE SPDT Toggle Switch.stp"
@@ -11294,7 +11294,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "85250e63-3b4e-408f-a29c-d5d9669fc0de")
+			(uuid "daa60218-2efe-466e-8efd-19252ad6ab9f")
 		)
 		(pad "1" thru_hole oval
 			(at 0 6)
@@ -11306,7 +11306,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "85250e63-3b4e-408f-a29c-d5d9669fc0de")
+			(uuid "e5568a1b-966d-4ead-bb35-c789c5d5407c")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-2-a-3d.stp"
@@ -11646,7 +11646,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "d19065a1-8d35-47e8-9140-f35cdafebc67")
+			(uuid "2a4b8ff3-10da-4c10-b4bf-a231b253d941")
 		)
 		(pad "1" thru_hole oval
 			(at 0 6)
@@ -11658,7 +11658,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "d19065a1-8d35-47e8-9140-f35cdafebc67")
+			(uuid "21cb2fa0-1632-40d9-9522-7f3f12a44b7b")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-2-a-3d.stp"
@@ -12119,7 +12119,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "febe813a-5e5e-4f4f-b15a-06975935a38a")
+			(uuid "2199503b-8ee8-44bf-8b7b-f71b23e3f2db")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -12131,7 +12131,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "febe813a-5e5e-4f4f-b15a-06975935a38a")
+			(uuid "8b008ff5-0d1a-4b09-a2d3-95395f75fd60")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -12143,7 +12143,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "febe813a-5e5e-4f4f-b15a-06975935a38a")
+			(uuid "d8ebc9c3-30ce-4905-9c76-b1b343bcf040")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -12153,7 +12153,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "febe813a-5e5e-4f4f-b15a-06975935a38a")
+			(uuid "50763e3e-c302-4fe9-a571-e37b8b22453e")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -12163,7 +12163,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "febe813a-5e5e-4f4f-b15a-06975935a38a")
+			(uuid "003e69c8-7819-4c85-8d10-fb97491b72af")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -12175,7 +12175,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "febe813a-5e5e-4f4f-b15a-06975935a38a")
+			(uuid "24aca567-a659-48a2-be78-13ad70310fb4")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -12187,7 +12187,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "febe813a-5e5e-4f4f-b15a-06975935a38a")
+			(uuid "9a26fcb8-2352-4abb-8130-cea55b8c7a2b")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -12199,7 +12199,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "febe813a-5e5e-4f4f-b15a-06975935a38a")
+			(uuid "e25cce5b-a45c-433a-99a0-5e95f05bfe3b")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -12211,7 +12211,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "febe813a-5e5e-4f4f-b15a-06975935a38a")
+			(uuid "1a0b35b3-0a0c-4765-866c-163407bccd59")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -12630,7 +12630,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "56444928-dd09-4e02-b319-c7b7815c9ee8")
+			(uuid "26e57e31-e2a1-4ebb-8eec-2f293d91a1a5")
 		)
 		(pad "1" thru_hole oval
 			(at 0 6)
@@ -12642,7 +12642,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "56444928-dd09-4e02-b319-c7b7815c9ee8")
+			(uuid "834b8f91-1b56-4b48-900c-6ea7ea6fcc38")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-2-a-3d.stp"
@@ -12869,7 +12869,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c1ab8353-3afb-47bd-9029-6efb4afa0436")
+			(uuid "5beea081-e387-4f6c-b61c-736d53a1e67e")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -12881,7 +12881,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c1ab8353-3afb-47bd-9029-6efb4afa0436")
+			(uuid "fc0bc3e3-1204-4287-975e-0e8fc87f361d")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -12893,7 +12893,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c1ab8353-3afb-47bd-9029-6efb4afa0436")
+			(uuid "a739b16f-2e8f-4fd2-86f7-827f9f29f1b3")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -12903,7 +12903,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c1ab8353-3afb-47bd-9029-6efb4afa0436")
+			(uuid "188ef25e-c050-46b4-aafc-f09dfdae9841")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -12913,7 +12913,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c1ab8353-3afb-47bd-9029-6efb4afa0436")
+			(uuid "a6092abf-cd81-4ca9-8a23-c4a8c64e4d9f")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -12925,7 +12925,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c1ab8353-3afb-47bd-9029-6efb4afa0436")
+			(uuid "5d0b7481-3b8b-4eb6-8770-c74df7b6764b")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -12937,7 +12937,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c1ab8353-3afb-47bd-9029-6efb4afa0436")
+			(uuid "61242c5b-98d9-4085-a11c-e85e8de0f7c6")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -12949,7 +12949,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c1ab8353-3afb-47bd-9029-6efb4afa0436")
+			(uuid "25d1778a-c98a-4b03-ae07-3e6577e2a77c")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -12961,7 +12961,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c1ab8353-3afb-47bd-9029-6efb4afa0436")
+			(uuid "9b57dcaf-7a5b-42ed-988e-1a0e9fb03090")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -13285,7 +13285,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "ae601a9d-71bd-4bc1-9bdb-9bae3f43a15b")
+			(uuid "7d35a665-bfd0-4ca7-935b-ad5e8e0aecdf")
 		)
 		(pad "1" thru_hole oval
 			(at 0 6)
@@ -13297,7 +13297,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "ae601a9d-71bd-4bc1-9bdb-9bae3f43a15b")
+			(uuid "fc4ca259-2fb7-4685-bcd2-d0923e5a9cec")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-2-a-3d.stp"
@@ -13529,7 +13529,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3d32621f-9e3a-46ca-9090-a2dd3ae09721")
+			(uuid "6f4628c5-edd4-4555-a4bf-a6ac8c4a3a5a")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/Eledis 1A11-NF1STSE SPDT Toggle Switch.stp"
@@ -13923,7 +13923,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "838e1225-d147-4490-9c7b-144ab391914e")
+			(uuid "ba4ce178-8d0b-4b9a-adc7-b60416c27415")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-0-a-3d.stp"
@@ -14241,7 +14241,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "5f1e288f-05ec-4eb5-9a1f-c92f1938ebc4")
+			(uuid "b31d7305-a2c7-400f-8074-94471559f83a")
 		)
 		(pad "1" thru_hole oval
 			(at 0 6)
@@ -14253,7 +14253,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "5f1e288f-05ec-4eb5-9a1f-c92f1938ebc4")
+			(uuid "b23f4d1b-5c4b-4fa1-b09c-898bc4536250")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-2-a-3d.stp"
@@ -14525,7 +14525,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c853a727-5f7e-455d-961f-1225f3d34eb4")
+			(uuid "a6658092-2dfb-4443-90fe-b0e4e49f2395")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -14537,7 +14537,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c853a727-5f7e-455d-961f-1225f3d34eb4")
+			(uuid "06f8737b-540a-49c1-8aa4-f12ef5d30343")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -14549,7 +14549,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c853a727-5f7e-455d-961f-1225f3d34eb4")
+			(uuid "504bd960-1fd2-4ace-b40b-fdf65b264330")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -14559,7 +14559,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c853a727-5f7e-455d-961f-1225f3d34eb4")
+			(uuid "2fd2b94a-2b91-44f8-88c2-8652f1919a0d")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -14569,7 +14569,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c853a727-5f7e-455d-961f-1225f3d34eb4")
+			(uuid "ad0a4000-8a2e-407a-81d9-ce8b854e7132")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -14581,7 +14581,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c853a727-5f7e-455d-961f-1225f3d34eb4")
+			(uuid "3d395d10-8388-4972-aa6f-99554e17b2db")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -14593,7 +14593,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c853a727-5f7e-455d-961f-1225f3d34eb4")
+			(uuid "e7dc4453-e78d-4528-a2a5-177a6374abc0")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -14605,7 +14605,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c853a727-5f7e-455d-961f-1225f3d34eb4")
+			(uuid "26571d7e-05db-428e-8ae7-932b8cb90cf2")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -14617,7 +14617,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c853a727-5f7e-455d-961f-1225f3d34eb4")
+			(uuid "34d66a2d-aff8-49ac-9da6-0ed22f017a1a")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -14932,7 +14932,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c6870a9a-41cd-4645-a30b-63d89fc9849b")
+			(uuid "262b9918-3b15-4052-8314-93d9aea76c6b")
 		)
 		(pad "1" thru_hole oval
 			(at 0 6)
@@ -14944,7 +14944,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "c6870a9a-41cd-4645-a30b-63d89fc9849b")
+			(uuid "a5d8b57b-1cb4-4ad4-93c9-29eaedabd6cd")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-2-a-3d.stp"
@@ -15371,7 +15371,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "6688b907-0a43-40dc-93ab-7ebf82905c1d")
+			(uuid "93ee666e-72fb-4c0c-969c-e1c04f7d0358")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-0-a-3d.stp"
@@ -15767,7 +15767,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "8f44a857-03b0-4cd2-9a9d-def9610a74a1")
+			(uuid "12246bcf-28a4-48d6-b7cc-6a9a1edcf7ff")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -15779,7 +15779,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "8f44a857-03b0-4cd2-9a9d-def9610a74a1")
+			(uuid "1c37054e-f4d1-4fa0-bf04-6601a9343117")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -15791,7 +15791,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "8f44a857-03b0-4cd2-9a9d-def9610a74a1")
+			(uuid "24b80cf7-9edd-4f53-819b-6404fc01a3b8")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -15801,7 +15801,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "8f44a857-03b0-4cd2-9a9d-def9610a74a1")
+			(uuid "56697e57-42b6-4b13-99f6-bd29b554fe0d")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -15811,7 +15811,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "8f44a857-03b0-4cd2-9a9d-def9610a74a1")
+			(uuid "483891cd-263f-4243-85a1-dfdae406fc7d")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -15823,7 +15823,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "8f44a857-03b0-4cd2-9a9d-def9610a74a1")
+			(uuid "f5d99a6e-ecba-4e3f-9f46-fb2d317f93bd")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -15835,7 +15835,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "8f44a857-03b0-4cd2-9a9d-def9610a74a1")
+			(uuid "1e0b6578-8749-4db4-a1aa-ff5b0471baf9")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -15847,7 +15847,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "8f44a857-03b0-4cd2-9a9d-def9610a74a1")
+			(uuid "4a2a902f-0728-4735-bee2-9c93b557c38c")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -15859,7 +15859,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "8f44a857-03b0-4cd2-9a9d-def9610a74a1")
+			(uuid "f58349b4-be51-409f-92e1-10d3395cd407")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -16130,7 +16130,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3f08aa4c-1b96-4cc7-9d08-53fe25e6e022")
+			(uuid "46374ff1-d848-42fd-a4de-0b63146b2c5e")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -16142,7 +16142,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3f08aa4c-1b96-4cc7-9d08-53fe25e6e022")
+			(uuid "5e0c7431-f48e-43fa-86ad-ac88e71e0f23")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -16154,7 +16154,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3f08aa4c-1b96-4cc7-9d08-53fe25e6e022")
+			(uuid "762acda1-d1d5-4fbd-bac4-25cb501fdf56")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -16164,7 +16164,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3f08aa4c-1b96-4cc7-9d08-53fe25e6e022")
+			(uuid "a975c4d9-c1f4-45e7-812e-ca8d5d832ea1")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -16174,7 +16174,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3f08aa4c-1b96-4cc7-9d08-53fe25e6e022")
+			(uuid "ad16e1a6-cd3d-4f32-bfd5-454b7f1bf8df")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -16186,7 +16186,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3f08aa4c-1b96-4cc7-9d08-53fe25e6e022")
+			(uuid "fd98c474-babe-43f9-8d4f-bed35e97ef3c")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -16198,7 +16198,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3f08aa4c-1b96-4cc7-9d08-53fe25e6e022")
+			(uuid "b9dd6593-7e6d-444e-80b2-c40600a97ccc")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -16210,7 +16210,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3f08aa4c-1b96-4cc7-9d08-53fe25e6e022")
+			(uuid "aaaf7a54-51fc-4d3e-9b3f-1efcd430dc80")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -16222,7 +16222,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3f08aa4c-1b96-4cc7-9d08-53fe25e6e022")
+			(uuid "9fc428a4-e893-4989-8047-232ae5d53b49")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -16486,7 +16486,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "bae64107-74bb-4534-a6df-c109e45e979f")
+			(uuid "98be8404-94b4-477d-91db-b122a3e6ac57")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -16498,7 +16498,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "bae64107-74bb-4534-a6df-c109e45e979f")
+			(uuid "7db23e72-1a5a-474b-a3cf-395986b9e255")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -16510,7 +16510,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "bae64107-74bb-4534-a6df-c109e45e979f")
+			(uuid "ec943677-aa40-41e9-a57d-cb5b875de704")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -16520,7 +16520,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "bae64107-74bb-4534-a6df-c109e45e979f")
+			(uuid "7a98f917-9443-454a-a05c-44c1ed64f6a1")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -16530,7 +16530,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "bae64107-74bb-4534-a6df-c109e45e979f")
+			(uuid "1074cf1a-658e-4e83-84d8-d2052e9c9f31")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -16542,7 +16542,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "bae64107-74bb-4534-a6df-c109e45e979f")
+			(uuid "104c3a23-aba8-4a74-8cab-68bd80918aa4")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -16554,7 +16554,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "bae64107-74bb-4534-a6df-c109e45e979f")
+			(uuid "9ad85f7a-0f8a-456a-b98c-897d3e75102e")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -16566,7 +16566,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "bae64107-74bb-4534-a6df-c109e45e979f")
+			(uuid "747e7745-91b3-4db7-a352-ec07d8f961a9")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -16578,7 +16578,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "bae64107-74bb-4534-a6df-c109e45e979f")
+			(uuid "648ecdff-d7c3-46e5-a378-b99d2ce49ae7")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -16768,7 +16768,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "01d7622c-4e37-4a72-8958-f8d0cf75097f")
+			(uuid "f67e1133-ec52-4ddf-88d5-239adc5d4399")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/Eledis 1A11-NF1STSE SPDT Toggle Switch.stp"
@@ -17072,7 +17072,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "5d8d0c81-19b7-47f7-8b9c-dafcfcd81653")
+			(uuid "aad6f0cd-5aea-49cf-99aa-66a9d6034931")
 		)
 		(pad "1" thru_hole oval
 			(at 0 6)
@@ -17084,7 +17084,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "5d8d0c81-19b7-47f7-8b9c-dafcfcd81653")
+			(uuid "d6de4e5b-a513-4239-bfb9-2095cb075d43")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-2-a-3d.stp"
@@ -17369,7 +17369,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "23660f59-b20b-48b5-872b-f80477be7f95")
+			(uuid "615b7250-ea83-4af9-a8fa-23f553058ca4")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -17381,7 +17381,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "23660f59-b20b-48b5-872b-f80477be7f95")
+			(uuid "7a4d0d26-7561-4e5c-88b3-c53a6edd8889")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -17393,7 +17393,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "23660f59-b20b-48b5-872b-f80477be7f95")
+			(uuid "cbbcd6ae-cfbe-4d57-b427-6c1687411138")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -17403,7 +17403,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "23660f59-b20b-48b5-872b-f80477be7f95")
+			(uuid "cdc0f2a4-9d47-455f-92a9-2e9c9c4c3d60")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -17413,7 +17413,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "23660f59-b20b-48b5-872b-f80477be7f95")
+			(uuid "6139f7a7-6121-4298-83ae-fdd23c003f1b")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -17425,7 +17425,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "23660f59-b20b-48b5-872b-f80477be7f95")
+			(uuid "0ee0d99b-f201-436e-91de-a873dc989c92")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -17437,7 +17437,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "23660f59-b20b-48b5-872b-f80477be7f95")
+			(uuid "f7692266-bac4-4e45-9256-af1f6e4de3ee")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -17449,7 +17449,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "23660f59-b20b-48b5-872b-f80477be7f95")
+			(uuid "7749da7e-0431-48af-a247-38600563aaf5")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -17461,7 +17461,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "23660f59-b20b-48b5-872b-f80477be7f95")
+			(uuid "d15b3aab-2276-449f-be96-63a92a9cf9c7")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -18113,7 +18113,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "1120ac06-3c1e-406e-a575-00af23edcfe8")
+			(uuid "f88d709b-4962-441c-af30-03149c0da1bc")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-0-a-3d.stp"
@@ -18462,7 +18462,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "b491ca64-dace-4a86-b1ed-e5a1216d2d25")
+			(uuid "3725b715-50d9-4330-b809-d43c4d914d2c")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -18474,7 +18474,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "b491ca64-dace-4a86-b1ed-e5a1216d2d25")
+			(uuid "87e5bedd-4fb0-4a4f-b692-d45f17af6ea4")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -18486,7 +18486,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "b491ca64-dace-4a86-b1ed-e5a1216d2d25")
+			(uuid "36864e6b-7178-4976-a704-531f129f94ad")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -18496,7 +18496,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "b491ca64-dace-4a86-b1ed-e5a1216d2d25")
+			(uuid "33f34eee-d5e8-4fb3-a3d8-b80714601c4a")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -18506,7 +18506,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "b491ca64-dace-4a86-b1ed-e5a1216d2d25")
+			(uuid "c725235c-253a-4b9f-a422-2d506e2deee5")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -18518,7 +18518,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "b491ca64-dace-4a86-b1ed-e5a1216d2d25")
+			(uuid "0d923916-99e9-402f-ae08-e27bd7bab89b")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -18530,7 +18530,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "b491ca64-dace-4a86-b1ed-e5a1216d2d25")
+			(uuid "49812813-0bb3-4642-8884-f5056f347317")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -18542,7 +18542,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "b491ca64-dace-4a86-b1ed-e5a1216d2d25")
+			(uuid "c1d67691-641d-42e2-b208-87efb0794d59")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -18554,7 +18554,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "b491ca64-dace-4a86-b1ed-e5a1216d2d25")
+			(uuid "3f41a42d-18d6-4efe-92a1-fbfa4ba78d0d")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -19018,7 +19018,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "196a361f-0677-48bf-a9b7-7f0862e43548")
+			(uuid "f67b0f81-f2d3-4c4f-9239-8f9ed3a83fb2")
 		)
 		(pad "1" thru_hole oval
 			(at 0 6)
@@ -19030,7 +19030,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "196a361f-0677-48bf-a9b7-7f0862e43548")
+			(uuid "61fcc061-3675-4643-ad53-8ab60d7574a5")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-0-a-3d.stp"
@@ -19437,7 +19437,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "00db473f-2b42-42c1-bad3-d6f17a8d00c5")
+			(uuid "1d859458-2e5a-4a4c-8de3-97f9d20e48d7")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -19449,7 +19449,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "00db473f-2b42-42c1-bad3-d6f17a8d00c5")
+			(uuid "0b587e06-1855-401d-8701-e1766fa1fef2")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -19461,7 +19461,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "00db473f-2b42-42c1-bad3-d6f17a8d00c5")
+			(uuid "4597e227-0d28-406c-a214-047b515db141")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -19471,7 +19471,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "00db473f-2b42-42c1-bad3-d6f17a8d00c5")
+			(uuid "78beac18-2051-440a-adb3-a8500e567fb2")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -19481,7 +19481,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "00db473f-2b42-42c1-bad3-d6f17a8d00c5")
+			(uuid "fe30bf17-2ba1-43f4-80e2-0402e541d9a8")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -19493,7 +19493,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "00db473f-2b42-42c1-bad3-d6f17a8d00c5")
+			(uuid "84d7b5f2-bd17-4c92-bfe9-505d9df43e54")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -19505,7 +19505,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "00db473f-2b42-42c1-bad3-d6f17a8d00c5")
+			(uuid "62d538d4-4f30-406c-8cc5-f99fd9d83d3c")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -19517,7 +19517,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "00db473f-2b42-42c1-bad3-d6f17a8d00c5")
+			(uuid "1a8c1d7b-38ae-48a2-aec2-776bbd02bc43")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -19529,7 +19529,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "00db473f-2b42-42c1-bad3-d6f17a8d00c5")
+			(uuid "e09d737b-3d07-41e3-b796-53256cceee42")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -19794,7 +19794,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "70158372-87e1-4fac-8999-690616f31350")
+			(uuid "ed7401ec-4628-47e3-8d84-a9ca0e90eb63")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/Eledis 1A11-NF1STSE SPDT Toggle Switch.stp"
@@ -20206,7 +20206,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "f1c57a8d-ca9c-4e6a-84ab-c4e61f96a545")
+			(uuid "e1fbc2ce-32ed-4c04-bf9e-d4ebfe4b1b52")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-0-a-3d.stp"
@@ -20627,7 +20627,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "1335ffa0-49dc-432c-b512-cefa95d38acf")
+			(uuid "0952849a-bea5-4a79-99e7-7878f5651d61")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-0-a-3d.stp"
@@ -20844,7 +20844,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "a420e215-65aa-4977-8410-2e5a61a24719")
+			(uuid "af847bff-c96e-4b1f-ad76-d9e9bd617e10")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/Eledis 1A11-NF1STSE SPDT Toggle Switch.stp"
@@ -21032,7 +21032,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3134e4df-a41b-43ca-a3bd-68fb45a67185")
+			(uuid "e821501f-1607-4a82-8bfc-5d7b46d4adb4")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/Eledis 1A11-NF1STSE SPDT Toggle Switch.stp"
@@ -21435,7 +21435,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "b076e8f4-ded9-4c5a-8b20-1fb9e37a870a")
+			(uuid "17be8bdb-1161-4cf9-8472-a4159454a2f1")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-0-a-3d.stp"
@@ -21993,7 +21993,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "084fcd3a-b83e-434b-9326-acee2e03930d")
+			(uuid "d67233aa-4fe9-496a-90f0-1ced678d3235")
 		)
 		(pad "1" thru_hole oval
 			(at 0 6)
@@ -22005,7 +22005,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "084fcd3a-b83e-434b-9326-acee2e03930d")
+			(uuid "9507248c-d234-4d66-894b-87e96d179da1")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-2-a-3d.stp"
@@ -22636,7 +22636,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "1716da43-3db9-4fcf-97e1-efbb91ed4a23")
+			(uuid "7d162f92-276d-4cfa-a745-aa789dba633b")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/ACCKPP1915NLP14.stp"
@@ -23508,7 +23508,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "111ae4c6-9e9f-4515-88bf-f7da7481ada4")
+			(uuid "b4edbab6-346b-4c35-aa14-53af648dd4ed")
 		)
 		(pad "1" thru_hole oval
 			(at 0 6)
@@ -23520,7 +23520,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "111ae4c6-9e9f-4515-88bf-f7da7481ada4")
+			(uuid "d9a1da6f-3d63-4484-ba46-a3face89d226")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-3-a-3d.stp"
@@ -23905,7 +23905,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "51e85432-9f1a-47bd-8e9b-4a9b1d64c722")
+			(uuid "0f0c0dd9-1d65-476d-9d94-4718acfa08a6")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -23917,7 +23917,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "51e85432-9f1a-47bd-8e9b-4a9b1d64c722")
+			(uuid "01e24fd8-4b7e-417e-98a8-0c0ceb1ca753")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -23929,7 +23929,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "51e85432-9f1a-47bd-8e9b-4a9b1d64c722")
+			(uuid "f9f3dfb3-d684-4b6a-ae6f-8114f291c89f")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -23939,7 +23939,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "51e85432-9f1a-47bd-8e9b-4a9b1d64c722")
+			(uuid "a32c618a-8dbe-49cb-b4f8-91a7d86eeeaa")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -23949,7 +23949,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "51e85432-9f1a-47bd-8e9b-4a9b1d64c722")
+			(uuid "c82da015-e401-47ca-9048-d8e35c863184")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -23961,7 +23961,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "51e85432-9f1a-47bd-8e9b-4a9b1d64c722")
+			(uuid "e2cf58a5-bc9a-4eac-a636-2e79c8b7951b")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -23973,7 +23973,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "51e85432-9f1a-47bd-8e9b-4a9b1d64c722")
+			(uuid "fc287e6b-61c7-4cf8-91cb-d3fd0a439480")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -23985,7 +23985,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "51e85432-9f1a-47bd-8e9b-4a9b1d64c722")
+			(uuid "40d4140e-89f2-4dcb-9858-72be4bdde856")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -23997,7 +23997,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "51e85432-9f1a-47bd-8e9b-4a9b1d64c722")
+			(uuid "69603237-4e50-445e-90f9-7f60248c06d4")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -24263,7 +24263,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "8775292a-6c32-4ec9-9e4a-8d4a8e651649")
+			(uuid "9fd39916-dde0-42b4-bd96-7ea9f07255c5")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -24275,7 +24275,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "8775292a-6c32-4ec9-9e4a-8d4a8e651649")
+			(uuid "0279603a-0687-4f75-ab1a-00c0090dd366")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -24287,7 +24287,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "8775292a-6c32-4ec9-9e4a-8d4a8e651649")
+			(uuid "aca81d80-e51f-4a65-bc62-053f300f852e")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -24297,7 +24297,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "8775292a-6c32-4ec9-9e4a-8d4a8e651649")
+			(uuid "f94d3946-1f99-469f-bd54-792fe443c116")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -24307,7 +24307,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "8775292a-6c32-4ec9-9e4a-8d4a8e651649")
+			(uuid "d37780c5-d011-48a9-ae4e-87230b6bec10")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -24319,7 +24319,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "8775292a-6c32-4ec9-9e4a-8d4a8e651649")
+			(uuid "7f4f8721-c27f-49ca-a1c1-58f3375d173f")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -24331,7 +24331,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "8775292a-6c32-4ec9-9e4a-8d4a8e651649")
+			(uuid "e33819c6-bdfa-4bde-ae4f-945e27c6afd2")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -24343,7 +24343,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "8775292a-6c32-4ec9-9e4a-8d4a8e651649")
+			(uuid "6b0fc563-b38a-469c-8de7-555158c840a4")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -24355,7 +24355,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "8775292a-6c32-4ec9-9e4a-8d4a8e651649")
+			(uuid "af635da7-1ac2-4d4a-bcd8-0073d27460bd")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -24604,7 +24604,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "365a442f-e0d3-41c3-b1d7-9c4093829dd1")
+			(uuid "3c8ed10a-c0a9-42c9-9181-3f5e273850db")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -24616,7 +24616,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "365a442f-e0d3-41c3-b1d7-9c4093829dd1")
+			(uuid "7dbd15f4-4782-4360-be49-0c39739fc295")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -24628,7 +24628,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "365a442f-e0d3-41c3-b1d7-9c4093829dd1")
+			(uuid "923f4b98-76cb-4d5b-9335-be950bec3966")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -24638,7 +24638,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "365a442f-e0d3-41c3-b1d7-9c4093829dd1")
+			(uuid "87ce8824-e167-4367-b38b-5a80827c64f2")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -24648,7 +24648,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "365a442f-e0d3-41c3-b1d7-9c4093829dd1")
+			(uuid "34fbb8b6-20be-4a1f-a756-32c511a9c5c0")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -24660,7 +24660,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "365a442f-e0d3-41c3-b1d7-9c4093829dd1")
+			(uuid "42c149c4-2dff-49ab-a279-bb033207ad7c")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -24672,7 +24672,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "365a442f-e0d3-41c3-b1d7-9c4093829dd1")
+			(uuid "748b2448-774e-4fbb-91e4-39428a48051b")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -24684,7 +24684,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "365a442f-e0d3-41c3-b1d7-9c4093829dd1")
+			(uuid "1d325a12-aae3-4079-9ba8-4465a62d0c87")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -24696,7 +24696,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "365a442f-e0d3-41c3-b1d7-9c4093829dd1")
+			(uuid "fedc20da-9f4d-4e04-a9f5-c7bb40993525")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -25032,7 +25032,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "4c350c82-426d-43a7-bbb2-b810a444914b")
+			(uuid "f4ca4704-59ca-4798-bdf1-9bc0dce5b697")
 		)
 		(pad "1" thru_hole oval
 			(at 0 6)
@@ -25044,7 +25044,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "4c350c82-426d-43a7-bbb2-b810a444914b")
+			(uuid "29e23502-6d54-4d45-aa3e-5d4e8f9d47b9")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-2-a-3d.stp"
@@ -25459,7 +25459,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "5c6c7d2d-4df8-4d9f-8451-131a16a0cd72")
+			(uuid "e89e6a40-38af-47eb-907e-ab03e27052fa")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-0-a-3d.stp"
@@ -26097,7 +26097,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "4c40b016-4b7c-4f85-85ae-ea646b488779")
+			(uuid "8d104b81-322a-4b5c-8c17-43cdc284cb58")
 		)
 		(pad "1" thru_hole oval
 			(at 0 6)
@@ -26109,7 +26109,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "4c40b016-4b7c-4f85-85ae-ea646b488779")
+			(uuid "a9344864-2bbf-47a9-8222-2f668ad78f42")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-2-a-3d.stp"
@@ -26539,7 +26539,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "96e3ed32-4154-4060-bd00-2b739cfa96fa")
+			(uuid "a5de99bc-a3ed-47cd-b9fa-592e83d25ce7")
 		)
 		(pad "1" thru_hole oval
 			(at 0 6)
@@ -26551,7 +26551,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "96e3ed32-4154-4060-bd00-2b739cfa96fa")
+			(uuid "f74e63b2-2256-4420-b20c-ee627c9ddfa0")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-0-a-3d.stp"
@@ -26993,7 +26993,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "2495f0ca-a734-4f6d-ab85-cd9c54ef22fb")
+			(uuid "ec4cb0c9-152a-45a9-80d2-067cd7eaf647")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/Eledis 1A11-NF1STSE SPDT Toggle Switch.stp"
@@ -27201,7 +27201,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "0d2b9cb2-8f2e-4b25-b4e0-4395b3e68656")
+			(uuid "1c4b479d-2111-4937-b72b-d2bac199cdfb")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/Eledis 1A11-NF1STSE SPDT Toggle Switch.stp"
@@ -27522,7 +27522,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "5222d08a-6101-4571-b602-ee0c5f5c237c")
+			(uuid "4d38b40e-5e85-446f-81e5-7071448a0fe1")
 		)
 		(pad "1" thru_hole oval
 			(at 0 6)
@@ -27534,7 +27534,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "5222d08a-6101-4571-b602-ee0c5f5c237c")
+			(uuid "dcf019ab-9728-4732-b8d2-931263c9ace7")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-2-a-3d.stp"
@@ -27878,7 +27878,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "6fb7fc23-65ca-4a5f-84f2-8515b892b263")
+			(uuid "7f01cf73-e735-40a5-93d2-6eca8b9da534")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/Eledis 1A11-NF1STSE SPDT Toggle Switch.stp"
@@ -28129,7 +28129,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "00878609-a422-4800-be04-2f99cf0c4b96")
+			(uuid "b361eaa4-180e-44cb-a503-2f4989e0b232")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -28141,7 +28141,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "00878609-a422-4800-be04-2f99cf0c4b96")
+			(uuid "37f2812b-f7b9-4caa-a8d6-a2cf1ee87404")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -28153,7 +28153,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "00878609-a422-4800-be04-2f99cf0c4b96")
+			(uuid "13d325ac-5d31-481d-95a9-a76090e41667")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -28163,7 +28163,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "00878609-a422-4800-be04-2f99cf0c4b96")
+			(uuid "11047e2b-6891-4419-8c5e-bd28967d7ab1")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -28173,7 +28173,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "00878609-a422-4800-be04-2f99cf0c4b96")
+			(uuid "ac15d237-851f-4d5c-82a1-f7ad7649861c")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -28185,7 +28185,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "00878609-a422-4800-be04-2f99cf0c4b96")
+			(uuid "b165f815-8d23-4c01-984a-83a2194104a6")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -28197,7 +28197,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "00878609-a422-4800-be04-2f99cf0c4b96")
+			(uuid "2e5a00bc-c648-48fa-bd28-2398c3f6ee00")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -28209,7 +28209,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "00878609-a422-4800-be04-2f99cf0c4b96")
+			(uuid "71fd38a8-576a-442a-8f99-4ba55e2af087")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -28221,7 +28221,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "00878609-a422-4800-be04-2f99cf0c4b96")
+			(uuid "2ce7b271-4f76-48c4-b69b-a0b8a2a7f9d7")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
@@ -28621,7 +28621,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "13b44a94-2b81-413f-9a2c-992c5a16aec0")
+			(uuid "e3c82e5a-9071-415e-9cae-79f55d01e57c")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-0-a-3d.stp"
@@ -29144,7 +29144,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3da8cc4c-99a9-49bc-a774-48848d104297")
+			(uuid "6021e79c-4a1c-40d1-adec-e6de119c2f19")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-0-a-3d.stp"
@@ -29673,7 +29673,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "b9add25f-c123-455e-85ad-8dba76b2fb9b")
+			(uuid "1ba006eb-36c1-4492-900f-c1908410f16b")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-0-a-3d.stp"
@@ -29945,7 +29945,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3474177b-53d9-4a67-b3e0-c0ddc42b3332")
+			(uuid "97b1b71d-15b9-45e2-b784-219004c8e06f")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/Eledis 1A11-NF1STSE SPDT Toggle Switch.stp"
@@ -30339,7 +30339,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "423fdf7a-7394-44de-9c58-5805dc6dac75")
+			(uuid "1882ac01-38e2-4ee6-aa3a-e323923d7150")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-0-a-3d.stp"
@@ -30734,7 +30734,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "3705089f-8600-4843-ba4a-d949405c49d0")
+			(uuid "03d64d00-d8ee-41e9-8eab-3e0c83f7d145")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-0-a-3d.stp"
@@ -30942,7 +30942,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "9dcabeca-0964-4860-a22f-402ee7a5b2c0")
+			(uuid "7e04579a-df82-433e-97ff-550222014d1c")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/Eledis 1A11-NF1STSE SPDT Toggle Switch.stp"
@@ -31266,7 +31266,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "54527e32-5898-4ff4-b6a4-dfdd3ec2b8b9")
+			(uuid "86b7daba-5595-4ffe-ae6a-15530d6c5c2e")
 		)
 		(pad "1" thru_hole oval
 			(at 0 6)
@@ -31278,7 +31278,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "54527e32-5898-4ff4-b6a4-dfdd3ec2b8b9")
+			(uuid "0fa13352-db5d-4a8b-9d45-35b1e6d968b1")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/c-5-1437624-2-a-3d.stp"
@@ -31568,7 +31568,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "2d9f1409-13e3-468c-bead-d7b17458bd97")
+			(uuid "b0cf7bca-a3ce-48f9-b86e-cd30b78df149")
 		)
 		(pad "1" thru_hole circle
 			(at -4.03 4.04)
@@ -31580,7 +31580,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "2d9f1409-13e3-468c-bead-d7b17458bd97")
+			(uuid "9eaa1dd0-1d46-4d19-98bf-991709f32087")
 		)
 		(pad "1" thru_hole circle
 			(at 0 -5.7)
@@ -31592,7 +31592,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "2d9f1409-13e3-468c-bead-d7b17458bd97")
+			(uuid "8c0cb8a3-ae3f-4939-9646-77610a4a76c2")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -31602,7 +31602,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "2d9f1409-13e3-468c-bead-d7b17458bd97")
+			(uuid "390fd14f-a545-4cb1-839d-468d4ed1d525")
 		)
 		(pad "1" connect circle
 			(at 0 0)
@@ -31612,7 +31612,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "2d9f1409-13e3-468c-bead-d7b17458bd97")
+			(uuid "eb615ae0-784b-474c-9d19-24c051c24cbb")
 		)
 		(pad "1" thru_hole circle
 			(at 0 5.7)
@@ -31624,7 +31624,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "2d9f1409-13e3-468c-bead-d7b17458bd97")
+			(uuid "e157c929-7a62-4a08-8684-a3c65272c657")
 		)
 		(pad "1" thru_hole circle
 			(at 4.03 4.04)
@@ -31636,7 +31636,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "2d9f1409-13e3-468c-bead-d7b17458bd97")
+			(uuid "754a2140-2b12-45aa-a5cc-588182236d43")
 		)
 		(pad "1" thru_hole circle
 			(at 4.04 -4.03)
@@ -31648,7 +31648,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "2d9f1409-13e3-468c-bead-d7b17458bd97")
+			(uuid "2b500025-73f5-4fdb-8c92-b0ac5afa8d08")
 		)
 		(pad "1" thru_hole circle
 			(at 5.7 0)
@@ -31660,7 +31660,7 @@
 			(pinfunction "1")
 			(pintype "input")
 			(zone_connect 2)
-			(uuid "2d9f1409-13e3-468c-bead-d7b17458bd97")
+			(uuid "56a5531d-c10e-4db6-8cee-3da594c06cc6")
 		)
 		(embedded_fonts no)
 		(model "${KIPRJMOD}/../Libraries/SynthStuff/3D_models/User Library-jack-4.STEP"
